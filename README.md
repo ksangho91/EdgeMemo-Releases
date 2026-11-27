@@ -4,7 +4,7 @@
 
 **[최신 버전 다운로드](https://github.com/ksangho91/EdgeMemo-Releases/releases/latest)**
 
-릴리스의 `EdgeMemo-버전-집PC용.zip`을 모두 풀고 `EdgeMemo.exe`를 실행하세요. Windows 10/11과 .NET Framework 4.8이 필요합니다.
+릴리스의 `EdgeMemo-버전-Windows.zip`(집 PC용)을 모두 풀고 `EdgeMemo.exe`를 실행하세요. Windows 10/11과 .NET Framework 4.8이 필요합니다.
 
 ## 사용하기
 
@@ -22,7 +22,7 @@
 
 0.7.2 이하에서 처음 업데이트할 때는 앱을 완전히 종료한 후 새 압축파일의 실행 파일과 설정 파일을 기존 폴더에 복사하세요. 기존 `data` 폴더는 유지하고 먼저 별도로 복사해 두세요. 자세한 절차는 압축파일의 시작 안내에 있습니다.
 
-`EdgeMemo-update.zip`은 앱이 사용하는 업데이트 전용 파일입니다. 처음 사용하는 PC에서는 `집PC용.zip`을 내려받으세요.
+`EdgeMemo-update.zip`은 앱이 사용하는 업데이트 전용 파일입니다. 처음 사용하는 PC에서는 `EdgeMemo-버전-Windows.zip`을 내려받으세요.
 
 ## 현재 제공 범위
 
